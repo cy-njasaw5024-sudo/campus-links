@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Links - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <header class="header navbar">
+            <div class="navbar-brand">
+                <h1 class="logo-small">🎓 Campus Links</h1>
+            </div>
+            <nav class="navbar-nav">
+                <a href="dashboard.html" class="nav-link active">Dashboard</a>
+                <a href="chat.html" class="nav-link">Chat</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <button class="btn btn-outline" onclick="logoutUser()">Logout</button>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <section class="dashboard-grid">
+                <div class="card">
+                    <h2>👥 Find Students</h2>
+                    <p>Browse and connect with other students on campus</p>
+                    <button class="btn btn-primary" onclick="loadStudents()">View All Students</button>
+                </div>
+
+                <div class="card">
+                    <h2>💬 Campus Chat</h2>
+                    <p>Join the real-time chat and connect with the community</p>
+                    <a href="chat.html" class="btn btn-primary">Go to Chat</a>
+                </div>
+
+                <div class="card">
+                    <h2>👤 Your Profile</h2>
+                    <p>Build your profile and showcase your interests</p>
+                    <a href="profile.html" class="btn btn-primary">Edit Profile</a>
+                </div>
+            </section>
+
+            <section class="students-section" id="studentsSection" style="display: none;">
+                <h2>Campus Students</h2>
+                <div class="students-grid" id="studentsGrid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

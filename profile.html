@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Links - Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <header class="header navbar">
+            <div class="navbar-brand">
+                <h1 class="logo-small">🎓 Campus Links</h1>
+            </div>
+            <nav class="navbar-nav">
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="chat.html" class="nav-link">Chat</a>
+                <a href="profile.html" class="nav-link active">Profile</a>
+                <button class="btn btn-outline" onclick="logoutUser()">Logout</button>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <div class="profile-container">
+                <div class="card profile-card">
+                    <h2>Your Profile</h2>
+
+                    <div class="avatar-section">
+                        <div class="avatar-display" id="avatarDisplay">
+                            <img id="avatarImg" src="https://via.placeholder.com/150" alt="Avatar">
+                        </div>
+                        <div class="avatar-upload">
+                            <label for="avatarFile" class="btn btn-secondary">Upload Avatar</label>
+                            <input type="file" id="avatarFile" name="avatar" accept="image/*" style="display: none;">
+                            <small>JPG, PNG, or GIF (Max 2MB)</small>
+                        </div>
+                    </div>
+
+                    <form id="profileForm" class="form">
+                        <div class="form-group">
+                            <label for="display_name">Full Name</label>
+                            <input type="text" id="display_name" name="display_name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="major">Major/Field of Study</label>
+                            <input type="text" id="major" name="major" placeholder="e.g., Computer Science, Business">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bio">Bio</label>
+                            <textarea id="bio" name="bio" placeholder="Tell other students about yourself" rows="5"></textarea>
+                        </div>
+
+                        <div id="profileMessage" class="message"></div>
+
+                        <button type="submit" class="btn btn-primary">Save Profile</button>
+                    </form>
+                </div>
+
+                <div class="card profile-preview">
+                    <h3>Preview</h3>
+                    <div class="profile-preview-content">
+                        <img id="previewAvatar" src="https://via.placeholder.com/150" alt="Avatar" class="preview-avatar">
+                        <h4 id="previewName">Your Name</h4>
+                        <p id="previewMajor" class="preview-major"></p>
+                        <p id="previewBio" class="preview-bio"></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/profile.js"></script>
+</body>
+</html>
